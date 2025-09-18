@@ -1,0 +1,38 @@
+[
+  {
+    "code": "FYUP101",
+    "name": "Introduction to Multidisciplinary Studies",
+    "credits": 3,
+    "type": "Theory"
+  },
+  {
+    "code": "BED201",
+    "name": "Pedagogical Theories",
+    "credits": 4,
+    "type": "Theory"
+  },
+  {
+    "code": "ITEP301",
+    "name": "Teaching Practice",
+    "credits": 2,
+    "type": "Practical"
+  },
+  {
+    "code": "MED401",
+    "name": "Advanced Educational Psychology",
+    "credits": 3,
+    "type": "Theory"
+  },
+  {
+    "code": "SKILL102",
+    "name": "Digital Literacy",
+    "credits": 2,
+    "type": "Skill"
+  },
+  {
+    "code": "VALUE105",
+    "name": "Ethics and Human Values",
+    "credits": 2,
+    "type": "Value"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "S001",
+    "name": "Ananya Gupta",
+    "program": "FYUP",
+    "enrolledCourses": ["FYUP101", "SKILL102", "VALUE105"]
+  },
+  {
+    "id": "S002",
+    "name": "Rohan Mehta",
+    "program": "B.Ed.",
+    "enrolledCourses": ["BED201", "ITEP301", "VALUE105"]
+  },
+  {
+    "id": "S003",
+    "name": "Sneha Patil",
+    "program": "M.Ed.",
+    "enrolledCourses": ["MED401", "SKILL102"]
+  }
+]

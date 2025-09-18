@@ -1,0 +1,20 @@
+[
+  {
+    "id": "F001",
+    "name": "Dr. Asha Menon",
+    "expertise": ["FYUP101", "BED201", "VALUE105"],
+    "availability": ["Mon", "Tue", "Wed", "Thu"]
+  },
+  {
+    "id": "F002",
+    "name": "Prof. Rajeev Kumar",
+    "expertise": ["ITEP301", "MED401"],
+    "availability": ["Tue", "Wed", "Fri"]
+  },
+  {
+    "id": "F003",
+    "name": "Ms. Neha Joshi",
+    "expertise": ["SKILL102", "FYUP101"],
+    "availability": ["Mon", "Thu", "Fri"]
+  }
+]

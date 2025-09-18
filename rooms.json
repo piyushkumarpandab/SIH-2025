@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R101",
+    "name": "Lecture Hall A",
+    "type": "Theory",
+    "capacity": 60
+  },
+  {
+    "id": "R102",
+    "name": "Lecture Hall B",
+    "type": "Theory",
+    "capacity": 40
+  },
+  {
+    "id": "Lab1",
+    "name": "Digital Skills Lab",
+    "type": "Skill",
+    "capacity": 30
+  },
+  {
+    "id": "Prac1",
+    "name": "Teaching Practice Room",
+    "type": "Practical",
+    "capacity": 25
+  }
+]
